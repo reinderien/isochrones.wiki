@@ -1,3 +1,3 @@
 Will link screenshot images here.
 
-[[https://github.com/reinderien/isochrones.wiki/blob/main/img/screenshot.png|alt=screenshot]]
+[[https://github.com/reinderien/isochrones.wiki/blob/main/screenshot.png|alt=screenshot]]
